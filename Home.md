@@ -25,4 +25,4 @@ Aranym's config sections are named as follows:
 * [jit](Config-jit-section)
 * [video](Config-video-section)
 * [tos](Config-tos-section)
-* [ide0](Config-ide-section)
+* [ide0/ide1](Config-ide-section)
