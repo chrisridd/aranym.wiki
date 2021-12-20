@@ -1,4 +1,4 @@
-Aranym supports two IDE devices, so there is an `[ide0]` section for the master device and an `[ide1]` section for the slave device.
+Aranym emulates up to two IDE devices, so there is an `[ide0]` section for the master device and an `[ide1]` section for the slave device.
 
 | Name | Type | Default | Meaning |
 |------|------|---------|---------|
@@ -11,3 +11,5 @@ Aranym supports two IDE devices, so there is an `[ide0]` section for the master 
 | Heads | integer | (none) | Number of "heads" in disk image |
 | SectorsPerTrack | integer | (none) | Number of "sectors per track" in disk image |
 | ModelName | string | "Master" or "Slave" | Name of the device |
+
+The disk geometry (cylinders, heads, sectors per track) is set when Aranym or `fdisk` creates the disk image.
