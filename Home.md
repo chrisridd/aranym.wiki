@@ -19,7 +19,7 @@ setting4 = value4
 
 Aranym's config sections are named as follows:
 
-* global
-* startup
-* hotkeys
+* [global](Config-global-section)
+* [startup](Config-startup-section)
+* [hotkeys](Config-hotkeys-section)
 * ...
