@@ -1,4 +1,4 @@
-The global section has many settings, some of which are only enabled on some hosts.
+The `[global]` section has many settings, some of which are only enabled on some hosts.
 
 | Name | Type | Default | Meaning |
 |------|------|---------|---------|
