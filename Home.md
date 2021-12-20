@@ -22,4 +22,7 @@ Aranym's config sections are named as follows:
 * [global](Config-global-section)
 * [startup](Config-startup-section)
 * [hotkeys](Config-hotkeys-section)
-* ...
+* [jit](Config-jit-section)
+* [video](Config-video-section)
+* [tos](Config-tos-section)
+* [ide0](Config-ide-section)
