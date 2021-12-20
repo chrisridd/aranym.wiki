@@ -1,4 +1,4 @@
-This section lets you define a number of host system "hotkeys" that perform some Aranym function. If they require any keyboard modifiers those modifiers must use the following conventions:
+The `[hotkeys]` section lets you define a number of host system "hotkeys" that perform some Aranym function. If they require any keyboard modifiers those modifiers must use the following conventions:
 
 | Modifier key | Meaning |
 |--------------|---------|
