@@ -4,7 +4,7 @@ Aranym emulates up to two IDE devices, so there is an `[ide0]` section for the m
 |------|------|---------|---------|
 | Present | boolean | (none) | Set to `true` if the device is present (or `path` is not empty) |
 | IsCDROM | boolean | false | Set to `true` if this is a CDROM, `false` otherwise |
-| ByteSwap | boolean | false | Set to `true` if each pair of bytes should be swapped, `false` otherwise |
+| ByteSwap | boolean | false | Set to `true` if each pair of bytes should be swapped (compatible with normal disk images), `false` otherwise (compatible with Falcon IDE drives) |
 | ReadOnly | boolean | false | Set to `true` if the disk is read-only, `false` otherwise |
 | Path | path | (none) | Host path to disk image |
 | Cylinders | integer | (none) | Number of "cylinders" in disk image |
